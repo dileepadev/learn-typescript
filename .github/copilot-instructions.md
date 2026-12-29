@@ -3,7 +3,7 @@
 - Follow the project's code style.
 - Update documentation if necessary.
 - Refer to the following templates and guidelines before submitting your changes:
-  - [learn-python/](../) - Root directory of the repository
+  - [learn-typescript/](../) - Root directory of the repository
     - [.github/](./) - GitHub-specific files (workflows, templates, etc.)
       - [ISSUE_TEMPLATE/](./ISSUE_TEMPLATE) - Contains all issue templates
         - [bug_report.md](./ISSUE_TEMPLATE/bug_report.md) - Template for reporting bugs
