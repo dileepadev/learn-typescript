@@ -2,11 +2,15 @@
   "name": "learn-typescript",
   "version": "1.0.0",
   "description": "Code examples and exercises for learning TypeScript",
-  "main": "dist/index.js",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "tsc",
-    "start": "node dist/index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "npm run build --silent && node dist/scripts/run-examples.js",
+    "practice": "npm run build --silent && node dist/scripts/practice.js",
+    "test": "npm run build --silent && node --test \"dist/**/*.test.js\""
   },
   "keywords": [
     "typescript",
@@ -16,8 +20,11 @@
   "author": "Dileepa Bandara",
   "license": "MIT",
   "devDependencies": {
-    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
     "ts-node": "^10.0.0",
-    "@types/node": "^20.0.0"
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
   }
 }
