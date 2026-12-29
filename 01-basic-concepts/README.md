@@ -2,9 +2,11 @@
 
 ## Introduction
 
-In this lesson, we will cover the fundamental building blocks of TypeScript: variables, type annotations, and basic functions.
+In this lesson, we will cover the fundamental building blocks of TypeScript: variables, type annotations, control flow, and functions.
 
 ## Topics Covered
+
+### [variables.ts](variables.ts)
 
 1. **Basic Types**: `boolean`, `number`, `string`.
 2. **Type Annotations**: Explicitly specifying types (e.g., `let count: number`).
@@ -13,15 +15,37 @@ In this lesson, we will cover the fundamental building blocks of TypeScript: var
 5. **Arrays**: Typed lists of data.
 6. **Functions**: Typing arguments and return values.
 
+### [control-flow.ts](control-flow.ts)
+
+1. **Conditions**: `if`, `else`, `switch`, and the ternary operator.
+2. **Loops**: `for`, `for...of`, `for...in`, `while`, and `do...while`.
+3. **Loop Control**: `break` and `continue`.
+
+### [functions.ts](functions.ts)
+
+1. **Function Styles**: Declarations and arrow functions.
+2. **Parameters**: Optional, default, and rest parameters.
+3. **Functions as Values**: Function types, callbacks, and closures.
+4. **Overloads**: One function that accepts different argument types.
+
 ## How to Run
 
-To run the code in this lesson, ensure you have TypeScript installed or use `ts-node`.
+Run these commands from the root of the repository, after `npm install`.
 
 ```bash
-# Compile and run with tsc and node
-tsc
-node dist/01-basic-concepts/variables.js
+# Run every example in this lesson
+npm start -- 01
 
-# Or run directly with ts-node if installed
-# npx ts-node 01-basic-concepts/variables.ts
+# Or run one file
+npx ts-node 01-basic-concepts/variables.ts
 ```
+
+## Exercises
+
+Write your answers in [exercises.ts](exercises.ts), then check them:
+
+```bash
+npm run practice -- 01
+```
+
+If you get stuck, compare your code with [solutions.ts](solutions.ts).
