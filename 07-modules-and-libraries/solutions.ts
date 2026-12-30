@@ -2,7 +2,7 @@
 
 import path from "node:path";
 import { z } from "zod";
-import { distance, type Point } from "./geometry";
+import { distance, type Point } from "./lib/geometry";
 
 export function pathLength(points: Point[]): number {
     let total = 0;
