@@ -15,21 +15,23 @@ Changes are organized into the following categories:
 
 ## [1.0.0] - 2026-12-31
 
-The first release: nine lessons with runnable examples, exercises, and tested solutions.
+The first release: nine lessons and a final project, with runnable examples, exercises, and tested solutions.
 
 ### Added
 
-- Lesson 1, Basic Concepts: variables, control flow, and functions.
+- Lesson 1, Basic Concepts: variables, strings and numbers, control flow, functions, and objects.
 - Lesson 2, Data Structures: arrays, maps, sets, and tuples.
 - Lesson 3, Object-Oriented Programming: classes, interfaces, inheritance, and polymorphism.
-- Lesson 4, Type System: unions and narrowing, generics, and utility types.
+- Lesson 4, Type System: unions and narrowing, generics, utility types, and advanced types.
 - Lesson 5, File Handling: text and binary files with Node.js.
 - Lesson 6, Error Handling: `try`, `catch`, `finally`, custom errors, and result types.
 - Lesson 7, Modules and Libraries: imports, exports, and the `zod` package.
 - Lesson 8, Algorithms: sorting and searching.
 - Lesson 9, More Concepts: enums, async code, and generators.
-- Exercises with solutions and tests for every lesson.
-- `npm start` to run the examples, `npm run practice` to check your answers, and `npm test` to check the solutions.
+- Final project: an expense tracker for the command line that uses every lesson.
+- Exercises with hints, solutions, and tests for every lesson.
+- Common mistakes and questions with answers for every lesson.
+- `npm start` to run the examples, `npm run practice` to check your answers and see your progress, and `npm test` to check the solutions.
 - A CI workflow that builds the project, tests the solutions, and runs every example.
 
 <!-- e.g., -->
