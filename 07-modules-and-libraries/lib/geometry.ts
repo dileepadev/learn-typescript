@@ -1,6 +1,6 @@
-// 07-modules-and-libraries/geometry.ts
+// 07-modules-and-libraries/lib/geometry.ts
 //
-// A module with named exports. using-modules.ts imports it.
+// A module with named exports. ../using-modules.ts imports it.
 
 export const PI = 3.14159;
 

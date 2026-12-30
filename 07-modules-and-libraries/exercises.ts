@@ -3,10 +3,10 @@
 // Add the imports you need and replace each "throw" with your own code, then
 // run: npm run practice -- 07
 
-import type { Point } from "./geometry";
+import type { Point } from "./lib/geometry";
 
 // 1. Return the total length of a path through the points.
-//    Use the distance function from ./geometry.
+//    Use the distance function from ./lib/geometry.
 export function pathLength(points: Point[]): number {
     throw new Error("Not implemented yet");
 }
