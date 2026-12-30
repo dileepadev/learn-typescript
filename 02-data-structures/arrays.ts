@@ -29,6 +29,10 @@ console.log("some > 7:", numbers.some((n) => n > 7), "every > 7:", numbers.every
 console.log("default sort:", [10, 9, 1].sort()); // [1, 10, 9]
 console.log("numeric sort:", [10, 9, 1].sort((a, b) => a - b)); // [1, 9, 10]
 
+// sort() changes the array itself. toSorted() returns a sorted copy.
+const sortedCopy = numbers.toSorted((a, b) => a - b);
+console.log("sorted copy:", sortedCopy, "original:", numbers);
+
 // 6. Spread and destructuring
 const copy = [...numbers, 100];
 const [first, second, ...others] = copy;

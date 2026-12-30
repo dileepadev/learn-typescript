@@ -43,6 +43,7 @@ const unique = [...new Set([1, 1, 2, 3, 3])];
 console.log("unique:", unique);
 
 // 7. Combining sets
+// Node.js 22 also has built-in methods for this, such as union() and intersection().
 const frontend = new Set(["TypeScript", "CSS", "HTML"]);
 const backend = new Set(["TypeScript", "SQL"]);
 
