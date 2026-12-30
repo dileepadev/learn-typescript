@@ -22,3 +22,11 @@ export function countVowels(text: string): number {
 export function createMultiplier(factor: number): (value: number) => number {
     throw new Error("Not implemented yet");
 }
+
+// 5. Return "Sara from Galle", or "Sara from an unknown city" when the city is
+//    missing.
+export type Person = { name: string; address?: { city?: string } };
+
+export function introduce(person: Person): string {
+    throw new Error("Not implemented yet");
+}
