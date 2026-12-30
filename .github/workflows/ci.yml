@@ -36,3 +36,6 @@ jobs:
 
       - name: Run the examples
         run: npm start
+
+      - name: Run the practice report
+        run: npm run practice
