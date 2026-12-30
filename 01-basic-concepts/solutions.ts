@@ -1,5 +1,7 @@
 // 01-basic-concepts/solutions.ts
 
+import type { Person } from "./exercises";
+
 export function celsiusToFahrenheit(celsius: number): number {
     return (celsius * 9) / 5 + 32;
 }
@@ -24,4 +26,8 @@ export function countVowels(text: string): number {
 
 export function createMultiplier(factor: number): (value: number) => number {
     return (value) => value * factor;
+}
+
+export function introduce(person: Person): string {
+    return `${person.name} from ${person.address?.city ?? "an unknown city"}`;
 }

@@ -32,3 +32,9 @@ test("createMultiplier", () => {
     assert.equal(triple(4), 12);
     assert.equal(half(10), 5);
 });
+
+test("introduce", () => {
+    assert.equal(answers.introduce({ name: "Sara", address: { city: "Galle" } }), "Sara from Galle");
+    assert.equal(answers.introduce({ name: "Sara", address: {} }), "Sara from an unknown city");
+    assert.equal(answers.introduce({ name: "Sara" }), "Sara from an unknown city");
+});
