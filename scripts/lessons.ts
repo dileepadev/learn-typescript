@@ -7,10 +7,11 @@ import path from "node:path";
 const distRoot = path.join(__dirname, "..");
 
 // Returns the compiled lesson folders whose names start with the given prefix.
-// "02" matches "02-data-structures"; an empty prefix matches every lesson.
+// "02" and "2" match "02-data-structures"; an empty prefix matches every lesson.
 export function findLessons(prefix: string): string[] {
+    const start = /^\d$/.test(prefix) ? `0${prefix}` : prefix;
     const lessons = readdirSync(distRoot)
-        .filter((name) => /^\d{2}-/.test(name) && name.startsWith(prefix))
+        .filter((name) => /^\d{2}-/.test(name) && name.startsWith(start))
         .sort();
 
     if (lessons.length === 0) {

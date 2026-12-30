@@ -7,6 +7,7 @@
     "node": ">=22"
   },
   "scripts": {
+    "prebuild": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
     "build": "tsc",
     "start": "npm run build --silent && node dist/scripts/run-examples.js",
     "practice": "npm run build --silent && node dist/scripts/practice.js",
@@ -20,7 +21,7 @@
   "author": "Dileepa Bandara",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^20.0.0",
+    "@types/node": "^22.0.0",
     "ts-node": "^10.0.0",
     "typescript": "^5.0.0"
   },
