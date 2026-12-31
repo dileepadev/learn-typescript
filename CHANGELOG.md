@@ -13,11 +13,11 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
-## [1.0.0] - 2026-12-31
+## [v1.0.0] - 2026-12-31
 
 The first release: nine lessons and a final project, with runnable examples, exercises, and tested solutions.
 
-### Added
+### Added - v1.0.0
 
 - Lesson 1, Basic Concepts: variables, strings and numbers, control flow, functions, and objects.
 - Lesson 2, Data Structures: arrays, maps, sets, and tuples.
@@ -37,9 +37,8 @@ The first release: nine lessons and a final project, with runnable examples, exe
 <!-- e.g., -->
 <!-- Unreleased -->
 <!-- v2.0.0 -->
-<!-- v1.1.0 -->
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/learn-typescript/branches
-[1.0.0]: https://github.com/dileepadev/learn-typescript/releases/tag/v1.0.0
+[v1.0.0]: https://github.com/dileepadev/learn-typescript/releases/tag/v1.0.0
